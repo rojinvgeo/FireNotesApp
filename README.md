@@ -1,6 +1,6 @@
-# 📝 Firestore Notes & Chat App
+# 📝 Firestore Notes
 
-A real-time **Flutter + Firebase** project that allows users to create, sync, and manage notes or chat messages using **Cloud Firestore**. This project demonstrates how to integrate Firebase with Flutter, enabling real-time data storage, retrieval, and synchronization across devices.
+A real-time **Flutter + Firebase** project that allows users to create, sync, and manage notes using **Cloud Firestore**. This project demonstrates how to integrate Firebase with Flutter, enabling real-time data storage, synchronization across devices.
 
 ---
 
